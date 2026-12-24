@@ -1,5 +1,7 @@
 # pw-learnai-core
 
+> **Archived on December 24, 2026.** This repository is no longer maintained and accepts no issues or pull requests. Its content was last revised on October 1, 2026 and describes the tools, models and prices of that time; nothing here has been updated since. It stays available under its existing license for reference.
+
 A modular, open-source library of ideas, frameworks, and interactive tools for applied AI strategy and AI-assisted software development. Built by [Protocol Wealth LLC](https://protocolwealthllc.com). Licensed `MIT-0 OR Apache-2.0`. No certificate. No paywall. No marketing funnel.
 
 The repository is named `pw-learnai-core`; the learning library and its private frontend package retain the `pw-learnai` name.

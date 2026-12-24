@@ -2,6 +2,13 @@
 
 All notable changes to `pw-learnai` are recorded here.
 
+## 2026-12-24
+
+### Changed
+
+- Repository archived. The README and the site header carry a dated notice that the
+  library is no longer maintained and was last revised on October 1, 2026.
+
 ## 2026-09-30
 
 ### Added
