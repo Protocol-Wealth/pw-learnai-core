@@ -6,8 +6,10 @@ All notable changes to `pw-learnai` are recorded here.
 
 ### Changed
 
-- Repository archived. The README and the site header carry a dated notice that the
-  library is no longer maintained and was last revised on October 1, 2026.
+- Repository archived. The README, `CONTRIBUTING.md` and the site header carry a dated
+  notice that the library is no longer maintained; the README and the site header also
+  give the date its content was last revised, October 1, 2026. The README's invitations
+  to open issues and pull requests are withdrawn.
 
 ## 2026-09-30
 
