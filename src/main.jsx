@@ -592,6 +592,9 @@ function App() {
   return (
     <div className="min-h-screen bg-slate-50 text-slate-950">
       <header className="border-b border-slate-200 bg-white">
+        <p role="note" className="border-b border-amber-300 bg-amber-50 px-4 py-2 text-center text-sm text-amber-950">
+          Archived on December 24, 2026. This library is no longer maintained and was last revised on October 1, 2026.
+        </p>
         <div className="mx-auto flex max-w-7xl flex-col gap-4 px-4 py-4 sm:px-6 lg:flex-row lg:items-center lg:justify-between">
           <div>
             <h1 className="text-xl font-semibold">pw-learnai</h1>

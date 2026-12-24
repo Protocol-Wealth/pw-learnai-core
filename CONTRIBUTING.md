@@ -1,5 +1,7 @@
 # Contributing to pw-learnai
 
+> **Archived on December 24, 2026.** This repository no longer accepts issues or pull requests. The rest of this file is kept as a record of the contribution rules that applied while the library was maintained.
+
 Thanks for thinking about contributing. This library has a narrow bar for what gets merged, because the whole point is that modules are worth reading. Loose standards compound against the reader.
 
 ## What we accept

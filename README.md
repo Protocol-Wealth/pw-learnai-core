@@ -1,5 +1,7 @@
 # pw-learnai-core
 
+> **Archived on December 24, 2026.** This repository is no longer maintained and accepts no issues or pull requests. Its content was last revised on October 1, 2026 and describes the tools, models and prices of that time. It stays available under its existing license for reference.
+
 A modular, open-source library of ideas, frameworks, and interactive tools for applied AI strategy and AI-assisted software development. Built by [Protocol Wealth LLC](https://protocolwealthllc.com). Licensed `MIT-0 OR Apache-2.0`. No certificate. No paywall. No marketing funnel.
 
 The repository is named `pw-learnai-core`; the learning library and its private frontend package retain the `pw-learnai` name.
@@ -56,7 +58,7 @@ For AI notebooks, upload [`notebooklm/starter-bundle.md`](notebooklm/starter-bun
 ## Project state
 
 - [CHANGELOG.md](CHANGELOG.md) records shipped changes.
-- [GitHub issues](https://github.com/Protocol-Wealth/pw-learnai-core/issues) are the authoritative tracker for outstanding and planned work. Re-query them; no checked-in file mirrors them.
+- [GitHub issues](https://github.com/Protocol-Wealth/pw-learnai-core/issues) were the tracker while the library was maintained. They are read-only now and no further work is planned.
 - The estate design record is internal (pwos.app/build, signed-in advisors only).
 - The agent-systems entryway shipped in [PR #55](https://github.com/Protocol-Wealth/pw-learnai-core/pull/55), closing [#54](https://github.com/Protocol-Wealth/pw-learnai-core/issues/54).
 
@@ -206,7 +208,7 @@ Or copy any `.jsx` file in `components/interactive/` into your own project. They
 
 ### As a remix target
 
-Fork the repo. Edit the modules to fit your industry. Submit a PR if you want your work upstreamed, or keep it in your fork — that's what the permissive license is for.
+Fork the repo. Edit the modules to fit your industry and keep the result in your fork — that's what the permissive license is for.
 
 ## Structure
 
@@ -224,18 +226,12 @@ pw-learnai-core/
 │   └── ui/             # Shared primitives (buttons, cards)
 ├── notebooklm/         # Pre-assembled bundles for AI notebooks
 ├── assets/             # Images, diagrams, SVGs
-└── CONTRIBUTING.md     # How to submit a module or fix
+└── CONTRIBUTING.md     # The contribution rules used while the library was maintained
 ```
 
 ## Contributing
 
-Contributions welcome. The bar is specific:
-
-- **Falsifiable claims over fluent ones.** A claim that could describe the opposite outcome does not count.
-- **Artifacts over essays.** If you submit a new module, include at least one exercise producing something the reader could show another human.
-- **Honesty about limits.** State what the module does not cover and where its reasoning breaks down.
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for the submission template and review criteria.
+This repository is archived and takes no contributions. Fork it under its license and change it as you like. [CONTRIBUTING.md](CONTRIBUTING.md) is kept as a record of the bar that applied while the library was maintained.
 
 ## License
 
@@ -246,13 +242,13 @@ Licensed under either MIT-0 or Apache-2.0, at your option.
 
 SPDX-License-Identifier: `MIT-0 OR Apache-2.0`
 
-Use commercially, fork it, rename it. The only ask: if the module helped you, send a PR with what you learned.
+Use commercially, fork it, rename it.
 
 ## Who built this and why
 
 Protocol Wealth LLC is an SEC-registered RIA that does its own engineering. We built this library because the AI-strategy content available when we started was either expensive and generic (big-name university certificates) or free and shallow (blog posts and LinkedIn slop). We wrote what we wished we had. Keeping it open-source is how we make sure the next person does not have to re-derive it.
 
-Maintainer: [Nicholas Rygiel](https://github.com/rivendale) — Managing Partner / CTO / CISO, Protocol Wealth LLC.
+Maintained until December 24, 2026 by [Nicholas Rygiel](https://github.com/rivendale) — Managing Partner / CTO / CISO, Protocol Wealth LLC.
 
 ## Acknowledgments
 
